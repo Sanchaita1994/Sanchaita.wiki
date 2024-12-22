@@ -1,0 +1,19 @@
+
+# How to Send a Form Submission Confirmation or Thank You Email
+
+
+NOTE - Some Images have been blurred and edited to hide undisclosable
+information.
+
+In this tutorial, we will guide you through the process of setting up and customizing
+automated emails that are sent to users upon form submission. Whether you want to
+acknowledge receipt of their submission, provide further instructions, or simply express
+gratitude, this guide will help you create professional and personalized emails that
+reinforce your commitment to excellent service.
+Below are the steps to set up the Submission Confirmation/Thank You email on form
+submission:
+
+
+## Heading 2
+
+### heading3 

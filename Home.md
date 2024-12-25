@@ -16,4 +16,13 @@ submission:
 
 ## Heading 2
 
+Creating a table
+
+| | New Year | Durga Puja | Christmas |
+--- | --- | --- | ---
+| State | National | West Bengal | NAtional |
+| Date | 1st Jan | October | 25th Dec |
+
+
 ### heading3 
+

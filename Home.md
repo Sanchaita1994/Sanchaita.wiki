@@ -13,6 +13,7 @@ reinforce your commitment to excellent service.
 Below are the steps to set up the Submission Confirmation/Thank You email on form
 submission:
 
+![Scenic Beauty](https://github.com/Sanchaita1994/Sanchaita/blob/main/20241128_072555.jpg)
 
 ## Heading 2
 
@@ -25,4 +26,5 @@ Creating a table
 
 
 ### heading3 
+
 

@@ -31,7 +31,7 @@ Creating a table
 | Date | 1st Jan | October | 25th Dec |
 
 
-| | X | Y | Z |
+| No. | X | Y | Z |
 --- | --- | --- | ---
 | 1 | A | B | C |
 | 2 | D | E | F |
